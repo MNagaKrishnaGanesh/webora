@@ -1,0 +1,1131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Webora | Digital Growth Starts Here</title>
+<meta name="description" content="Webora creates modern websites for hospitals, clinics, educational institutions and businesses.">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    --orange:#ff6a00;
+    --dark:#0b0b0d;
+    --card:#17171b;
+    --muted:#a5a5ae;
+    --white:#fff;
+    --border:rgba(255,255,255,.10);
+}
+
+* {margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body {
+    background:var(--dark);
+    color:var(--white);
+    font-family:'DM Sans',sans-serif;
+    overflow-x:hidden;
+}
+a {text-decoration:none;color:inherit}
+button,input,select,textarea {font:inherit}
+img {max-width:100%;display:block}
+
+/* NAVIGATION */
+nav {
+    position:sticky;
+    top:0;
+    z-index:1000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    background:rgba(11,11,13,.88);
+    backdrop-filter:blur(18px);
+    border-bottom:1px solid var(--border);
+}
+.logo {
+    font-family:'Space Grotesk',sans-serif;
+    font-size:30px;
+    font-weight:700;
+    letter-spacing:-2px;
+}
+.logo span {color:var(--orange)}
+.nav-links {display:flex;gap:28px;align-items:center}
+.nav-links a {font-size:14px;color:#ddd;transition:.3s}
+.nav-links a:hover {color:var(--orange)}
+.nav-cta,.btn {
+    background:var(--orange);
+    color:white!important;
+    padding:13px 23px;
+    border-radius:30px;
+    font-weight:700;
+    display:inline-block;
+    transition:.3s;
+    border:0;
+    cursor:pointer;
+}
+.nav-cta:hover,.btn:hover {
+    transform:translateY(-4px);
+    box-shadow:0 10px 35px #ff6a0055;
+}
+.menu-btn {
+    display:none;
+    background:none;
+    border:0;
+    color:white;
+    font-size:26px;
+}
+
+/* HERO */
+.hero {
+    min-height:700px;
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    align-items:center;
+    gap:50px;
+    padding:100px 8%;
+    position:relative;
+    overflow:hidden;
+}
+.hero:before {
+    content:"";
+    position:absolute;
+    width:500px;height:500px;
+    background:#ff6a0019;
+    filter:blur(100px);
+    border-radius:50%;
+    top:10%;right:5%;
+}
+.hero-content {position:relative;z-index:2}
+.eyebrow {
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    color:#ff9a54;
+    background:#ff6a0017;
+    border:1px solid #ff6a0044;
+    padding:10px 17px;
+    border-radius:40px;
+    font-size:13px;
+    margin-bottom:25px;
+}
+.dot {
+    width:8px;height:8px;
+    border-radius:50%;
+    background:var(--orange);
+    box-shadow:0 0 15px var(--orange);
+}
+.hero h1 {
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(45px,6vw,78px);
+    line-height:1.04;
+    letter-spacing:-3px;
+    margin-bottom:25px;
+}
+.hero h1 span {color:var(--orange)}
+.hero p {
+    color:var(--muted);
+    line-height:1.9;
+    font-size:17px;
+    max-width:570px;
+    margin-bottom:30px;
+}
+.hero-buttons {display:flex;gap:15px;flex-wrap:wrap}
+.outline-btn {
+    padding:13px 23px;
+    border:1px solid #555;
+    border-radius:30px;
+    transition:.3s;
+}
+.outline-btn:hover {border-color:var(--orange);color:var(--orange)}
+.hero-note {
+    margin-top:35px;
+    color:#aaa;
+    font-size:13px;
+}
+.hero-image {position:relative;z-index:2}
+.hero-image img {
+    width:100%;
+    height:470px;
+    object-fit:cover;
+    border-radius:28px;
+    border:1px solid #ffffff20;
+    box-shadow:0 30px 80px #0009;
+}
+.floating {
+    position:absolute;
+    background:#202025ee;
+    border:1px solid #ffffff20;
+    border-radius:17px;
+    padding:18px 21px;
+    box-shadow:0 15px 40px #0008;
+    animation:float 4s ease-in-out infinite;
+}
+.floating strong {color:var(--orange);font-size:22px}
+.floating small {display:block;color:#ccc;margin-top:5px}
+.float-a {top:40px;left:-45px}
+.float-b {bottom:35px;right:-35px;animation-delay:1.5s}
+@keyframes float {
+    0%,100% {transform:translateY(0)}
+    50% {transform:translateY(-14px)}
+}
+
+/* COMMON */
+section {padding:95px 8%}
+.section-title {
+    text-align:center;
+    max-width:720px;
+    margin:0 auto 50px;
+}
+.section-title .mini {
+    color:var(--orange);
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-weight:700;
+}
+.section-title h2 {
+    font-family:'Space Grotesk',sans-serif;
+    font-size:clamp(32px,4vw,48px);
+    letter-spacing:-1.5px;
+    margin:14px 0;
+}
+.section-title h2 span {color:var(--orange)}
+.section-title p {color:var(--muted);line-height:1.8}
+
+/* TRUST STRIP */
+.trust-strip {
+    padding:25px 8%;
+    background:#151518;
+    border-top:1px solid var(--border);
+    border-bottom:1px solid var(--border);
+    display:flex;
+    justify-content:space-around;
+    gap:20px;
+    flex-wrap:wrap;
+    color:#ddd;
+    font-weight:600;
+}
+.trust-strip span {font-size:14px}
+
+/* SERVICES */
+.services-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+.service-card {
+    background:linear-gradient(145deg,#1c1c21,#121215);
+    border:1px solid var(--border);
+    border-radius:22px;
+    overflow:hidden;
+    transition:.35s;
+}
+.service-card:hover {
+    transform:translateY(-9px);
+    border-color:#ff6a0088;
+}
+.service-card img {
+    height:190px;
+    width:100%;
+    object-fit:cover;
+    transition:.5s;
+}
+.service-card:hover img {transform:scale(1.05)}
+.service-info {padding:25px}
+.service-icon {font-size:27px;margin-bottom:12px}
+.service-info h3 {font-size:20px;margin-bottom:10px}
+.service-info p {font-size:14px;color:var(--muted);line-height:1.8}
+
+/* ABOUT */
+.about {
+    background:#141417;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:65px;
+    align-items:center;
+}
+.about-image img {
+    width:100%;
+    height:440px;
+    object-fit:cover;
+    border-radius:25px;
+}
+.about-content h2 {
+    font-family:'Space Grotesk',sans-serif;
+    font-size:45px;
+    line-height:1.15;
+    margin:15px 0 22px;
+}
+.about-content h2 span {color:var(--orange)}
+.about-content p {color:var(--muted);line-height:1.9;margin-bottom:22px}
+.feature {
+    display:flex;
+    gap:13px;
+    align-items:flex-start;
+    margin:18px 0;
+}
+.check {
+    color:var(--orange);
+    font-size:21px;
+}
+.feature p {margin:0}
+
+/* BENEFITS */
+.benefit-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+.benefit {
+    padding:30px;
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:20px;
+}
+.benefit .symbol {font-size:32px;margin-bottom:17px}
+.benefit h3 {margin-bottom:10px}
+.benefit p {color:var(--muted);font-size:14px;line-height:1.8}
+
+/* VIDEO */
+.video-section {background:#141417}
+.video-wrap {
+    max-width:950px;
+    margin:auto;
+    border:1px solid var(--border);
+    border-radius:24px;
+    overflow:hidden;
+    background:#090909;
+    box-shadow:0 25px 70px #0007;
+}
+.video-wrap iframe {
+    width:100%;
+    aspect-ratio:16/9;
+    display:block;
+    border:0;
+}
+.video-caption {
+    padding:22px;
+    color:var(--muted);
+    line-height:1.7;
+    font-size:14px;
+}
+
+/* TESTIMONIALS */
+.testimonial-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+.testimonial {
+    padding:30px;
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:20px;
+}
+.testimonial .stars {color:#ffb323;letter-spacing:3px;font-size:19px}
+.testimonial blockquote {
+    color:#ddd;
+    line-height:1.8;
+    margin:20px 0;
+    font-size:14px;
+}
+.customer {
+    display:flex;
+    gap:13px;
+    align-items:center;
+}
+.avatar {
+    width:42px;height:42px;
+    border-radius:50%;
+    background:#ff6a0025;
+    display:grid;
+    place-items:center;
+    color:var(--orange);
+    font-weight:800;
+}
+.customer small {display:block;color:var(--muted);margin-top:4px}
+
+/* PROCESS */
+.process-grid {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+.process {
+    text-align:center;
+    padding:25px 15px;
+}
+.process-number {
+    width:60px;height:60px;
+    background:#ff6a001a;
+    color:var(--orange);
+    border:1px solid #ff6a0055;
+    border-radius:20px;
+    display:grid;
+    place-items:center;
+    font-size:21px;
+    font-weight:800;
+    margin:0 auto 20px;
+}
+.process p {color:var(--muted);font-size:14px;line-height:1.7;margin-top:10px}
+
+/* REGISTRATION */
+.registration {
+    background:linear-gradient(130deg,#1b120d,#111114 65%);
+}
+.form-box {
+    max-width:820px;
+    margin:auto;
+    background:#19191eea;
+    border:1px solid #ffffff20;
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 25px 70px #0005;
+}
+.form-box h3 {font-size:26px;margin-bottom:10px}
+.form-box>p {color:var(--muted);margin-bottom:28px}
+.form-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+}
+.form-group {display:flex;flex-direction:column;gap:9px}
+.form-group.full {grid-column:1/-1}
+.form-group label {font-size:13px;color:#ddd}
+.form-group input,.form-group select,.form-group textarea {
+    background:#101014;
+    color:white;
+    border:1px solid #393940;
+    border-radius:11px;
+    padding:15px;
+    outline:none;
+    width:100%;
+}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus {
+    border-color:var(--orange);
+}
+.form-group textarea {min-height:110px;resize:vertical}
+.submit {
+    width:100%;
+    margin-top:23px;
+    padding:17px;
+    background:var(--orange);
+    color:white;
+    border:0;
+    border-radius:12px;
+    font-weight:800;
+    cursor:pointer;
+    transition:.3s;
+}
+.submit:hover {background:#e85f00;transform:translateY(-2px)}
+
+/* FEEDBACK */
+.feedback-box {
+    max-width:650px;
+    margin:auto;
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:22px;
+    padding:35px;
+    text-align:center;
+}
+.rating-stars {
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    margin:22px 0;
+}
+.rating-stars span {
+    font-size:38px;
+    color:#555;
+    cursor:pointer;
+    transition:.2s;
+}
+.rating-stars span.active {color:#ffb323}
+.rating-stars span:hover {transform:scale(1.15)}
+.feedback-box textarea {
+    width:100%;
+    background:#101014;
+    border:1px solid #393940;
+    color:white;
+    border-radius:10px;
+    padding:15px;
+    margin-bottom:18px;
+}
+
+/* CONTACT */
+.contact {
+    background:#151518;
+    text-align:center;
+}
+.contact h2 {
+    font-family:'Space Grotesk',sans-serif;
+    font-size:43px;
+    margin-bottom:15px;
+}
+.contact p {color:var(--muted);margin-bottom:25px;line-height:1.8}
+.contact-number {color:var(--orange);font-size:22px;font-weight:700}
+
+/* FOOTER */
+footer {
+    background:#08080a;
+    padding:55px 8% 25px;
+}
+.footer-top {
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+    flex-wrap:wrap;
+    padding-bottom:35px;
+}
+.footer-about {max-width:360px}
+.footer-about p {color:var(--muted);line-height:1.8;margin-top:15px}
+.footer-links {display:flex;gap:22px;flex-wrap:wrap}
+.footer-links a {color:#aaa;font-size:14px}
+.footer-links a:hover {color:var(--orange)}
+.copyright {
+    border-top:1px solid var(--border);
+    padding-top:22px;
+    text-align:center;
+    color:#777;
+    font-size:13px;
+}
+
+/* FLOATING WHATSAPP */
+.whatsapp {
+    position:fixed;
+    right:24px;
+    bottom:24px;
+    z-index:100;
+    background:#25d366;
+    color:white;
+    padding:15px 21px;
+    border-radius:40px;
+    font-weight:700;
+    box-shadow:0 10px 30px #0008;
+}
+
+/* REVEAL */
+.reveal {
+    opacity:0;
+    transform:translateY(28px);
+    transition:opacity .8s ease,transform .8s ease;
+}
+.reveal.visible {opacity:1;transform:translateY(0)}
+
+@media(max-width:950px) {
+    .hero {grid-template-columns:1fr;padding-top:75px}
+    .hero-image {max-width:650px}
+    .about {grid-template-columns:1fr}
+    .services-grid,.benefit-grid,.testimonial-grid {grid-template-columns:repeat(2,1fr)}
+    .process-grid {grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:650px) {
+    nav {padding:17px 5%}
+    .menu-btn {display:block}
+    .nav-links {
+        display:none;
+        position:absolute;
+        top:70px;left:0;right:0;
+        background:#121216;
+        padding:25px;
+        flex-direction:column;
+        border-bottom:1px solid var(--border);
+    }
+    .nav-links.open {display:flex}
+    section {padding:70px 6%}
+    .hero {padding:75px 6%;min-height:auto}
+    .hero h1 {letter-spacing:-2px}
+    .hero-image img {height:320px}
+    .floating {display:none}
+    .services-grid,.benefit-grid,.testimonial-grid,
+    .process-grid,.form-grid {grid-template-columns:1fr}
+    .form-box {padding:25px 18px}
+    .about-content h2 {font-size:35px}
+    .contact h2 {font-size:34px}
+    .trust-strip {justify-content:center}
+    .whatsapp {right:13px;bottom:13px}
+}
+@media(prefers-reduced-motion:reduce) {
+    *,*::before,*::after {
+        animation-duration:.01ms!important;
+        transition-duration:.01ms!important;
+        scroll-behavior:auto!important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#home" class="logo">Web<span>ora.</span></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+    <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#showcase">Showcase</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#register" class="nav-cta">Start Your Project ↗</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+    <div class="hero-content reveal">
+        <div class="eyebrow"><span class="dot"></span> YOUR DIGITAL GROWTH PARTNER</div>
+
+        <h1>Turn Your Business Into A <span>Digital Brand.</span></h1>
+
+        <p>
+            Your business deserves more than just a social media page.
+            Webora builds modern, professional websites for hospitals,
+            clinics, educational institutions and growing businesses.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#register" class="btn">Build My Website ↗</a>
+            <a href="#services" class="outline-btn">Explore Services</a>
+        </div>
+
+        <div class="hero-note">
+            ✦ Modern design &nbsp; ✦ Mobile friendly &nbsp; ✦ Business focused
+        </div>
+    </div>
+
+    <div class="hero-image reveal">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85"
+             alt="Modern professional business workspace">
+
+        <div class="floating float-a">
+            <strong>24/7</strong>
+            <small>Your business online</small>
+        </div>
+
+        <div class="floating float-b">
+            <strong>🌐 Online Presence</strong>
+            <small>Reach more customers</small>
+        </div>
+    </div>
+</header>
+
+<div class="trust-strip">
+    <span>🏥 Healthcare</span>
+    <span>🎓 Education</span>
+    <span>🏢 Small Businesses</span>
+    <span>🧪 Diagnostics</span>
+    <span>💻 Digital Services</span>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+    <div class="section-title reveal">
+        <div class="mini">WHAT WE DO</div>
+        <h2>Websites For Every <span>Business</span></h2>
+        <p>We create attractive digital experiences that help businesses present their services professionally.</p>
+    </div>
+
+    <div class="services-grid">
+
+        <article class="service-card reveal">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80" alt="Modern hospital">
+            <div class="service-info">
+                <div class="service-icon">🏥</div>
+                <h3>Hospital Websites</h3>
+                <p>Showcase doctors, departments, treatments, facilities, contact details and appointment enquiries.</p>
+            </div>
+        </article>
+
+        <article class="service-card reveal">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=80" alt="Healthcare professional">
+            <div class="service-info">
+                <div class="service-icon">🩺</div>
+                <h3>Clinic Websites</h3>
+                <p>Help patients discover your clinic, services, timings, doctors and location.</p>
+            </div>
+        </article>
+
+        <article class="service-card reveal">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="Classroom">
+            <div class="service-info">
+                <div class="service-icon">🎓</div>
+                <h3>Tuition Centre Websites</h3>
+                <p>Present courses, faculty, batch timings, admissions and student enquiries.</p>
+            </div>
+        </article>
+
+        <article class="service-card reveal">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80" alt="Training classroom">
+            <div class="service-info">
+                <div class="service-icon">📚</div>
+                <h3>Coaching Websites</h3>
+                <p>Promote your training programs, course details, registrations and achievements.</p>
+            </div>
+        </article>
+
+        <article class="service-card reveal">
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80" alt="Medical laboratory">
+            <div class="service-info">
+                <div class="service-icon">🧪</div>
+                <h3>Diagnostic Websites</h3>
+                <p>Display available tests, diagnostic services, timings and contact information.</p>
+            </div>
+        </article>
+
+        <article class="service-card reveal">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80" alt="Business office">
+            <div class="service-info">
+                <div class="service-icon">🏢</div>
+                <h3>Business Websites</h3>
+                <p>Build your brand identity and give customers a professional place to discover your business.</p>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <div class="about-image reveal">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85" alt="Team collaborating on a digital project">
+    </div>
+
+    <div class="about-content reveal">
+        <div class="mini" style="color:var(--orange);letter-spacing:2px">ABOUT WEBORA</div>
+        <h2>We Help Local Businesses <span>Go Digital.</span></h2>
+
+        <p>
+            Many great businesses still do not have a professional website.
+            Webora aims to bridge that gap by making modern website development
+            accessible to local businesses.
+        </p>
+
+        <div class="feature">
+            <span class="check">✓</span>
+            <p>Modern and professional website designs.</p>
+        </div>
+
+        <div class="feature">
+            <span class="check">✓</span>
+            <p>Mobile-friendly layouts for every customer.</p>
+        </div>
+
+        <div class="feature">
+            <span class="check">✓</span>
+            <p>Clear business information and enquiry options.</p>
+        </div>
+
+        <div class="feature">
+            <span class="check">✓</span>
+            <p>Website solutions based on your business requirements.</p>
+        </div>
+
+        <a href="#register" class="btn">Let's Build Together ↗</a>
+    </div>
+</section>
+
+<!-- BENEFITS -->
+<section>
+    <div class="section-title reveal">
+        <div class="mini">THE WEBORA ADVANTAGE</div>
+        <h2>More Than Just A <span>Website</span></h2>
+        <p>We focus on making your business look professional and easy to discover online.</p>
+    </div>
+
+    <div class="benefit-grid">
+        <div class="benefit reveal">
+            <div class="symbol">📱</div>
+            <h3>Mobile First</h3>
+            <p>Easy-to-use websites that work on mobile phones, tablets and desktops.</p>
+        </div>
+        <div class="benefit reveal">
+            <div class="symbol">⚡</div>
+            <h3>Fast Experience</h3>
+            <p>Clean layouts that help visitors find the information they need quickly.</p>
+        </div>
+        <div class="benefit reveal">
+            <div class="symbol">🎨</div>
+            <h3>Modern Design</h3>
+            <p>Beautiful designs that match your business identity and brand.</p>
+        </div>
+        <div class="benefit reveal">
+            <div class="symbol">📍</div>
+            <h3>Business Visibility</h3>
+            <p>Display your contact information, services and location online.</p>
+        </div>
+        <div class="benefit reveal">
+            <div class="symbol">🤝</div>
+            <h3>Personal Support</h3>
+            <p>We discuss your requirements and help you understand the process.</p>
+        </div>
+        <div class="benefit reveal">
+            <div class="symbol">🚀</div>
+            <h3>Growth Ready</h3>
+            <p>Build a digital foundation that can grow as your business expands.</p>
+        </div>
+    </div>
+</section>
+
+<!-- VIDEO SHOWCASE -->
+<section class="video-section" id="showcase">
+    <div class="section-title reveal">
+        <div class="mini">OUR SHOWCASE</div>
+        <h2>See What A <span>Website Can Do</span></h2>
+        <p>Explore a website presentation. Replace this video with your own Webora project walkthrough when ready.</p>
+    </div>
+
+    <div class="video-wrap reveal">
+        <iframe
+            src="https://www.youtube-nocookie.com/embed/VIDEO_ID_HERE"
+            title="Webora website showcase"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+        </iframe>
+        <div class="video-caption">
+            <strong style="color:white">Webora Project Showcase</strong><br>
+            Add your own YouTube video ID in the code to display your website demo here.
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+    <div class="section-title reveal">
+        <div class="mini">CUSTOMER EXPERIENCES</div>
+        <h2>Building Better <span>Experiences</span></h2>
+        <p>Customer feedback matters. This section is ready for genuine reviews from your customers.</p>
+    </div>
+
+    <div class="testimonial-grid">
+        <article class="testimonial reveal">
+            <div class="stars">★★★★★</div>
+            <blockquote>
+                "The Webora team understood our requirements and helped us create a professional online presence."
+            </blockquote>
+            <div class="customer">
+                <div class="avatar">H</div>
+                <div>
+                    <strong>Hospital Client</strong>
+                    <small>Sample testimonial – replace with real feedback</small>
+                </div>
+            </div>
+        </article>
+
+        <article class="testimonial reveal">
+            <div class="stars">★★★★★</div>
+            <blockquote>
+                "A clean website makes it easier for students and parents to understand our courses and contact us."
+            </blockquote>
+            <div class="customer">
+                <div class="avatar">E</div>
+                <div>
+                    <strong>Education Client</strong>
+                    <small>Sample testimonial – replace with real feedback</small>
+                </div>
+            </div>
+        </article>
+
+        <article class="testimonial reveal">
+            <div class="stars">★★★★★</div>
+            <blockquote>
+                "Having our business information in one professional website is a great step for our brand."
+            </blockquote>
+            <div class="customer">
+                <div class="avatar">B</div>
+                <div>
+                    <strong>Business Client</strong>
+                    <small>Sample testimonial – replace with real feedback</small>
+                </div>
+            </div>
+        </article>
+    </div>
+    <p style="text-align:center;color:#888;font-size:12px;margin-top:22px">
+        These are illustrative examples, not verified customer reviews. Publish only genuine feedback with permission.
+    </p>
+</section>
+
+<!-- PROCESS -->
+<section>
+    <div class="section-title reveal">
+        <div class="mini">SIMPLE PROCESS</div>
+        <h2>Your Digital Journey In <span>Four Steps</span></h2>
+        <p>From the first conversation to launching your website.</p>
+    </div>
+
+    <div class="process-grid">
+        <div class="process reveal">
+            <div class="process-number">01</div>
+            <h3>Register</h3>
+            <p>Share your business information and website requirements.</p>
+        </div>
+        <div class="process reveal">
+            <div class="process-number">02</div>
+            <h3>Discuss</h3>
+            <p>We understand your business and discuss the best solution.</p>
+        </div>
+        <div class="process reveal">
+            <div class="process-number">03</div>
+            <h3>Develop</h3>
+            <p>We design and build your website based on your needs.</p>
+        </div>
+        <div class="process reveal">
+            <div class="process-number">04</div>
+            <h3>Launch</h3>
+            <p>Your website goes live and your digital journey begins.</p>
+        </div>
+    </div>
+</section>
+
+<!-- REGISTRATION -->
+<section class="registration" id="register">
+    <div class="section-title reveal">
+        <div class="mini">GET STARTED</div>
+        <h2>Let's Build Your <span>Website</span></h2>
+        <p>Tell us about your business. We'll get in touch to discuss your requirements.</p>
+    </div>
+
+    <div class="form-box reveal">
+        <h3>Business Registration Form</h3>
+        <p>Fill in your information below.</p>
+
+        <form id="businessForm">
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="ownerName">Owner / Contact Name *</label>
+                    <input id="ownerName" type="text" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="businessName">Business Name *</label>
+                    <input id="businessName" type="text" placeholder="Enter business name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="businessType">Business Type *</label>
+                    <select id="businessType" required>
+                        <option value="">Select type</option>
+                        <option>Hospital</option>
+                        <option>Clinic</option>
+                        <option>Dental Clinic</option>
+                        <option>Tuition Centre</option>
+                        <option>Coaching Centre</option>
+                        <option>School</option>
+                        <option>Diagnostic Laboratory</option>
+                        <option>Other Business</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile Number *</label>
+                    <input id="mobile" type="tel" placeholder="10-digit mobile number"
+                           maxlength="10" pattern="[0-9]{10}" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input id="email" type="email" placeholder="Your email">
+                </div>
+
+                <div class="form-group">
+                    <label for="city">City *</label>
+                    <input id="city" type="text" placeholder="Your city" required>
+                </div>
+
+                <div class="form-group full">
+                    <label for="websiteType">Website Requirement</label>
+                    <select id="websiteType">
+                        <option>Business Website</option>
+                        <option>Hospital / Clinic Website</option>
+                        <option>Appointment Booking Website</option>
+                        <option>Education / Admission Website</option>
+                        <option>E-commerce Website</option>
+                        <option>Custom Website</option>
+                        <option>Need Guidance</option>
+                    </select>
+                </div>
+
+                <div class="form-group full">
+                    <label for="requirements">Describe Your Requirements</label>
+                    <textarea id="requirements" placeholder="Tell us what you want in your website..."></textarea>
+                </div>
+
+            </div>
+
+            <button type="submit" class="submit">Submit Your Registration →</button>
+        </form>
+    </div>
+</section>
+
+<!-- CUSTOMER FEEDBACK -->
+<section id="feedback">
+    <div class="section-title reveal">
+        <div class="mini">YOUR VOICE MATTERS</div>
+        <h2>Share Your <span>Feedback</span></h2>
+        <p>Tell us what you think about Webora.</p>
+    </div>
+
+    <div class="feedback-box reveal">
+        <h3>Rate Your Experience</h3>
+        <p style="color:var(--muted);margin-top:9px">Choose between 1 and 5 stars.</p>
+
+        <div class="rating-stars" id="ratingStars">
+            <span data-value="1">★</span>
+            <span data-value="2">★</span>
+            <span data-value="3">★</span>
+            <span data-value="4">★</span>
+            <span data-value="5">★</span>
+        </div>
+
+        <textarea id="review" rows="4" placeholder="Write your feedback here..."></textarea>
+        <button class="btn" onclick="sendFeedback()">Send Feedback ↗</button>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+    <div class="mini" style="color:var(--orange);letter-spacing:2px">LET'S CONNECT</div>
+    <h2>Ready To Take Your Business Online?</h2>
+    <p>Let's discuss how Webora can help your business build a professional digital presence.</p>
+    <div class="contact-number">+91 8050277743</div>
+    <br>
+    <a href="https://wa.me/918050277743?text=Hello%20Webora%2C%20I%20want%20to%20build%20a%20website."
+       class="btn" target="_blank" rel="noopener">Talk To Webora ↗</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-top">
+        <div class="footer-about">
+            <a href="#home" class="logo">Web<span>ora.</span></a>
+            <p>Helping hospitals, educational institutions and local businesses build their digital identity through modern websites.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#showcase">Showcase</a>
+            <a href="#register">Register</a>
+            <a href="#feedback">Feedback</a>
+        </div>
+    </div>
+
+    <div class="copyright">
+        © 2026 Webora. All Rights Reserved. | Contact: +91 8050277743
+    </div>
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/918050277743?text=Hello%20Webora%2C%20I%20am%20interested%20in%20your%20services."
+   target="_blank" rel="noopener">WhatsApp Us</a>
+
+<script>
+/* WEBORA WHATSAPP NUMBER */
+const WHATSAPP_NUMBER = "918050277743";
+
+/* MOBILE MENU */
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("open");
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => navLinks.classList.remove("open"));
+});
+
+/* OPEN WHATSAPP */
+function openWhatsApp(message) {
+    const url = "https://wa.me/" + WHATSAPP_NUMBER +
+                "?text=" + encodeURIComponent(message);
+    window.open(url, "_blank");
+}
+
+/* BUSINESS REGISTRATION */
+document.getElementById("businessForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const mobile = document.getElementById("mobile").value.trim();
+
+    if (!/^[0-9]{10}$/.test(mobile)) {
+        alert("Please enter a valid 10-digit mobile number.");
+        return;
+    }
+
+    const message = `
+WEBORA - NEW BUSINESS REGISTRATION
+
+Owner Name: ${document.getElementById("ownerName").value}
+Business Name: ${document.getElementById("businessName").value}
+Business Type: ${document.getElementById("businessType").value}
+Customer Mobile: ${mobile}
+Email: ${document.getElementById("email").value}
+City: ${document.getElementById("city").value}
+Website Requirement: ${document.getElementById("websiteType").value}
+
+Additional Requirements:
+${document.getElementById("requirements").value}
+    `;
+
+    openWhatsApp(message);
+});
+
+/* CUSTOMER RATING */
+let selectedRating = 0;
+
+document.querySelectorAll("#ratingStars span").forEach(star => {
+    star.addEventListener("click", function() {
+        selectedRating = Number(this.dataset.value);
+
+        document.querySelectorAll("#ratingStars span").forEach(item => {
+            item.classList.toggle(
+                "active",
+                Number(item.dataset.value) <= selectedRating
+            );
+        });
+    });
+});
+
+/* FEEDBACK */
+function sendFeedback() {
+    if (!selectedRating) {
+        alert("Please select a star rating.");
+        return;
+    }
+
+    const review = document.getElementById("review").value.trim();
+
+    const message = `
+WEBORA CUSTOMER FEEDBACK
+
+Rating: ${selectedRating}/5
+Feedback: ${review || "No written feedback"}
+    `;
+
+    openWhatsApp(message);
+}
+
+/* SCROLL ANIMATIONS */
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+</script>
+
+</body>
+</html>
